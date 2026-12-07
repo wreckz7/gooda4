@@ -1,0 +1,17 @@
+{
+  "next_id": 3,
+  "tasks": [
+    {
+      "id": 1,
+      "title": "Read the search lab instructions",
+      "due": "2027-05-11",
+      "completed": false
+    },
+    {
+      "id": 2,
+      "title": "Outline the directory comparison",
+      "due": "2027-05-13",
+      "completed": true
+    }
+  ]
+}
